@@ -68,7 +68,7 @@ python Sri_Aurobindo_Proximity_Search.py
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-python Sri_Aurobindo_Proximity_Search.py
+python PROXIMITY SEARCH - CWSA - FINAL.py
 ```
 On Linux, the "Open PDF" button relies on `xdg-open`, which almost every
 desktop distro ships with already.
